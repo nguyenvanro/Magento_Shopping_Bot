@@ -1,0 +1,4 @@
+[tool.robocorp.browser]
+browserEngine = "chrome"
+headless = false
+args = ["--incognito"]
